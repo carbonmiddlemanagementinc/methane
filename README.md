@@ -18,7 +18,7 @@ Prepared by the Carbon Management and the Transition Program, Center on Global E
 
 | Tab | Contents |
 |---|---|
-| Global Methane Map | Oil and gas methane in 34 basins in 21 countries measured by MethaneSAT (2024–25): leak rates and measured vs. inventory; country estimates from satellites (2023 and 2019) vs. what countries report to the UN; large leaks seen since 2024; UN leak alerts (UNEP MARS sites, whether each was reported to the government or operator and whether anyone replied); coal mines from UNEP's coal methane database (mostly steel-making coal) with coal alert sites; GHGSat's 2023 site emissions on a 1° grid; IEA 2025 country estimates as an option in the country view; a close-up of each basin with its measured area, Carbon Mapper large-leak sites colored by how often they leak, days imaged, oil and gas fields and 2023 gas flares |
+| Global Methane Map | Oil and gas methane in 34 basins in 21 countries measured by MethaneSAT (2024–25): leak rates and measured vs. inventory; country estimates from satellites (2023 and 2019) vs. what countries report to the UN; large leaks seen since 2024; UN leak alerts (UNEP MARS sites, whether each was reported to the government or operator and whether anyone replied); coal mines from UNEP's coal methane database (mostly steel-making coal) with coal alert sites; GHGSat's 2023 site emissions on a 1° grid; abandoned oil and gas wells by country (IEA 2025, with EPA's US figure for comparison); IEA 2025 country estimates as an option in the country view; a close-up of each basin with its measured area, Carbon Mapper large-leak sites colored by how often they leak, days imaged, oil and gas fields and 2023 gas flares |
 | EU import rules | The EU Methane Regulation's import requirements and their status; methane per GJ of oil and gas for the EU's 33 named oil and gas suppliers by four estimates (IEA 2025 whole chain and upstream, satellite 2023, countries' UN reports) against a limit you set; the EU's largest crude streams by field (Eurostat) beside MethaneSAT measurements of the basins they come from, where one exists; EU coal suppliers with UNEP mine intensities; how much of the world's oil and gas methane is tied to sales to the EU, Japan, South Korea, China and India; and the cut from a fee charged by those importers compared with the same fee charged by every producing country (IEA abatement costs) |
 | United States | Measured leak rates by basin today, measured vs. EPA inventory, cost to reach 0.5% by basin, policy scenarios, low-producing wells, clean-gas supply; interstate pipelines with EPA-reported compressor stations, storage and LNG; an optional coal layer (underground mines reporting methane to EPA, 2023, with satellite coal plume sites); close-ups of large-leak sites in nine basins, colored by how often they leak or by nearest infrastructure |
 | Cost of reaching 0.5% in the US | US oil and gas value chain only (coal mine methane is not included). Least-cost abatement curve across 25 measures, 14 source categories and 19 basins; target slider; sensitivities and Monte Carlo range |
@@ -32,6 +32,8 @@ Prepared by the Carbon Management and the Transition Program, Center on Global E
 ![Coal mines](docs/world_coal.png)
 
 ![GHGSat 2023](docs/world_ghgsat.png)
+
+![Abandoned wells](docs/world_abandoned.png)
 
 ![EU import rules](docs/eu.png)
 
@@ -94,7 +96,7 @@ Full assumptions, benchmark comparisons and limitations are on the page's Assump
 - **Transmission compressor stations, storage and LNG facilities:** EPA Greenhouse Gas Reporting Program, subpart W, reporting year 2023 (Envirofacts)
 - **Gathering-line emission factor:** Yu et al. 2022, Environmental Science & Technology Letters
 - **Pipelines:** EIA natural gas interstate pipelines, via DOT National Transportation Atlas Database
-- **Costs:** EPA regulatory impact analyses for OOOOb/c (2024) and the Waste Emissions Charge (2024); ICF for EDF (2014); ICF for ONE Future (2016)
+- **Costs:** EPA regulatory impact analyses for OOOOb/c (2024) and the Waste Emissions Charge (2024); ICF for EDF (2014); ICF for ONE Future (2016); Raimi et al. 2021, Environmental Science & Technology 55, 10224 (well plugging); EPA GHG Inventory 1990–2022 abandoned oil and gas wells annex tables (April 2024); Raimi and Cilento 2026, RFF Working Paper 26-07 (orphaned wells: plugging costs and measured emission rates, shown on the Cost tab and as two sensitivities)
 - **Policy status:** CRS R48906 (April 2026); Holland & Knight on EPA's October 29, 2026 proposal
 - **EU import rules:** Regulation (EU) 2024/1787 and COM(2026) 569; Eurostat nrg_ti_oil, nrg_ti_gas, nrg_ti_sff and nrg_ti_coifpm (2024); UN Comtrade (2024); Energy Institute Statistical Review of World Energy 2026; IEA Global Methane Tracker 2026 data files (emissions and abatement costs); East et al. 2025; Omara et al. 2026 (basin intensities); UNEP IMEO Coal Methane Database; Öko-Institut; EDF; CATF and Carbon Limits; S&P Global
 - **Base maps:** US Census Bureau boundaries via us-atlas

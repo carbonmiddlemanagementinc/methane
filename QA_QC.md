@@ -112,6 +112,20 @@ Each fix was applied on top of the one before it. The last row of each table rep
 | V1: site counts from Omara et al. 2022 (1.2 wells per site, 81% low-producing, 1.03 wells per plugged site) | 12,836 | 1.551% | 2,732 | 1,383 | 10,245 |
 | V2: well-site shares recomputed from GHGI 2023, gas-well produced water added | 12,836 | 1.551% | 2,712 | 1,383 | 10,182 |
 
+## Changes after pass 6 (December 3, 2026)
+
+- **Orphaned wells added to the Cost tab, outside the baseline.** A new table shows the cost per tonne of plugging orphaned sites, using Raimi and Cilento 2026 (RFF Working Paper 26-07).
+  - The figures are on the cost curve's basis: 2025 dollars, tonnes discounted at 7%, emissions falling 6.4% a year over 25 years.
+  - Plugging comes in at or below the model's last tonne ($1,383) only above about 770 g/h at the average site cost, or 400 g/h at the median cost.
+  - In the paper's sample, the median measured well emits 2 g/h and the mean 91.2 g/h.
+- **Two plugging-cost sensitivities.** These use the 2026 orphan-site averages in place of Raimi et al. 2021's $97,000 per site:
+  - Average cost ($69,300): $2.5 billion a year.
+  - Median cost ($36,000): $2.2 billion a year.
+  - The central case is unchanged.
+- **EPA abandoned-well figures added as a reference, not to the baseline.** EPA's annex tables give 303 kt of methane in 2022 from 3.9 million abandoned wells; 302.8 kt of that is from the 2.2 million unplugged wells, an average of 136 kg a year, or 15.5 g/h. Added to the 2035 baseline, that would move the leakage rate from 1.55% to 1.59%. It is not added, because some of it is probably already in the measured basin rates. The orphaned-wells table gains a row at EPA's average rate.
+- **Abandoned wells wording: an error of ours, reversed the same day.** Earlier on December 3 we changed two passages to say the IEA country figures exclude abandoned wells. That was wrong. The IEA emissions file counts them under "Abandoned facilities" in its Reason column (3.3 Mt worldwide in 2025, 4.1% of 81.0 Mt), and our check had looked only at the production-source column. The original wording, that the IEA figures include abandoned wells, is restored. The EU tab now notes it, and the fee caveat says the 62.3 Mt avoidable includes 2.7 Mt from plugging abandoned wells, priced above $3,000 a tonne.
+- **New Global Methane Map view: Abandoned wells.** This view shows IEA 2025 emissions from abandoned oil and gas wells for 61 countries, with each country's share of its own oil and gas methane. It also shows the IEA's avoidable amount and cost (Methane Abatement Model, "Monitor and plug abandoned wells": 2.7 Mt, $64–147 per MBtu) and, for the US, EPA's 303 kt for comparison.
+
 ## Pass 6: whole page (November 17, 2026)
 
 Five independent reviewers each took one area: the EU tab's inputs and maths; its fee, reach, coal and crude-by-field models; the Global Methane Map; the US model and tabs; and the Sheet, package and rendering. The full report is `qa_pass6_2026-11-17.md`.

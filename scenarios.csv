@@ -13,6 +13,8 @@ Measured baseline 20% lower,1861.2,1050.5,0.01241,True
 Measured baseline 20% higher,4675.0,5743.5,0.01861,True
 Target 1.0% instead of 0.5%,209.3,187.0,0.01551,True
 Target 0.2% (OGCI near-zero level),,,0.01551,False
+"Plugging at the 2026 orphan-well average ($69,300 per site, Raimi and Cilento 2026)",2515.0,1127.3,0.01551,True
+"Plugging at the 2026 orphan-well median ($36,000 per site, Raimi and Cilento 2026)",2247.3,1119.6,0.01551,True
 "Plugging gives up $5,950 a year per site (EPA gas wells, 15 BOE/d or less)",3120.4,1716.5,0.01551,True
 "MethaneSAT full observation-domain rates for Permian and Eagle Ford (2.6%, 2.4%)",2842.5,1501.9,0.01595,True
 Unmeasured areas follow AEO conventional gas (x0.44 to 2035),2223.5,1291.2,0.01471,True

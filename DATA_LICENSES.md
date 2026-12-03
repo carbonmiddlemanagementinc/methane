@@ -76,3 +76,10 @@ Not included. MethaneSAT Level 3 and Level 4 data may not be redistributed in ra
 - **UNEP IMEO Coal Methane Database** (May 2026). CC BY 4.0.
 - **Omara et al. 2026** (MethaneSAT basin intensities beside EU crude streams), Research Square preprint, Supplementary Data 1, CC BY 4.0.
 - Regulation (EU) 2024/1787 and COM(2026) 569 are EU legal texts; CATF and Carbon Limits documents are cited, not reproduced.
+
+## Orphaned wells (Cost tab)
+
+- **EPA, Inventory of U.S. Greenhouse Gas Emissions and Sinks 1990–2022, abandoned oil and gas wells annex tables** (April 8, 2024). US government work, public domain.
+
+- **Raimi, D. and Cilento, C. 2026.** Costs and Benefits of Decommissioning Orphaned Oil and Gas Wells: Evidence from Six States. Resources for the Future Working Paper 26-07. Summary statistics (site costs, measured emission rates) cited with attribution.
+- **BEA GDP price index** (FRED series A191RG3A086NBEA), public domain, for converting to 2025 dollars.
